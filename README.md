@@ -122,6 +122,23 @@ hive run exports/your_agent_name --input '{"key": "value"}'
 
 **[📖 Complete Setup Guide](docs/environment-setup.md)** - Detailed instructions for agent development
 
+If you are **not using Claude** (for example, you are using a free-tier LLM provider such as **Groq**), follow the manual agent path below.
+If you are using **Claude Code**, you can skip this section and continue to the **Features** section.
+
+### Free-tier learning path (Groq users)
+
+For free-tier users, the recommended way to continue learning Hive is by working with the manual agent example.
+
+**What to do next:**
+- Run `core/examples/manual_agent.py`
+- Confirm the agent runs successfully and produces output
+- Edit the agent goal or tools and re-run it to understand how Hive executes agents
+
+This manual-agent workflow is the supported learning path for free-tier users.
+
+> **Note:** Some guided workflows (for example, `/hive` via Claude Code) require a Claude login.  
+> Free-tier users can still build and understand Hive agents using the manual agent path before upgrading.
+
 ## Features
 
 - **[Goal-Driven Development](docs/key_concepts/goals_outcome.md)** - Define objectives in natural language; the coding agent generates the agent graph and connection code to achieve them
